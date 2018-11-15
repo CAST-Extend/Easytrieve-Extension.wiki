@@ -158,4 +158,4 @@ none
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast User Community
 ## Version 1.0.1 Release Notes
-* Refined many patterens, created new objects
+* Refined many patterns, created new objects and made it working!
