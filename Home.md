@@ -156,6 +156,6 @@ none
 # Release Notes
 
 ## Version 1.0.0 Release Notes
-* Initial version created by Cast User Community
+* Initial version created by Cast User Community which was not working in > 8.0.
 ## Version 1.0.1 Release Notes
 * Refined many patterns, created new objects and made it working!
