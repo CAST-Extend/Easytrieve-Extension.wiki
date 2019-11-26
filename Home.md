@@ -41,7 +41,7 @@ Use Cases of Extension:
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
 It relies on UA.    
 Furthermore, it has been tested with:    
-- CAST AIP 8.3.6  
+- CAST AIP 8.3.16  
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers
@@ -55,6 +55,18 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 <a name="configuration"></a>
 # Configuration instructions
+
+Amend the AdvancedJCL.xml file located in CAST Installation folder with the following lines.
+
+    <PROGRAM>
+		<NAME>EZTPA00</NAME>
+		<COMMENT>Utility for executing Easytrieve Programs</COMMENT>
+		<DDCARD>
+			<NAME>SYSIN</NAME>
+			<Link>CALL</Link>
+		</DDCARD>
+	</PROGRAM>
+
 
 Once registered, this extension is integrated to the normal process of CAST analysis.
 
