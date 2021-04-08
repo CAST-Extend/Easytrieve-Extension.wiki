@@ -171,5 +171,5 @@ none
 * Initial version created by Cast User Community.
 ## Version 1.0.1 Release Notes
 * Refined many patterns, created new objects and made it working!
-## Version 1.0.2 Release Notes
+## Version 1.0.3 Release Notes
 Replaced Pre processor Batch script with python script to make it compatible with Console.
