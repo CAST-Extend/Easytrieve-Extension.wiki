@@ -173,3 +173,5 @@ none
 * Refined many patterns, created new objects and made it working!
 ## Version 1.0.3 Release Notes
 Replaced Pre processor Batch script with python script to make it compatible with Console.
+## Version 1.0.4 Release Notes
+Updated Pre processor script
