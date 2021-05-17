@@ -115,6 +115,8 @@ The source code for Easytrieve  need to be delivered with the following file ex
 
 Analyze your delivered application source code in the CAST Management Studio using a User Defined UA Job by Selecting Easytrieve from the technology list.
 
+<a name="checks"></a>
+
 ## Checks to be performed upon analysis
 
 Once the Extension has been used in the CAST AIP analysis/snapshot process, this sections describes the typical outputs, results that can be expected, depending on the extension type. It present, the typical outputs, objects and links in case of extension of technology coverage that can be displayed in CAST Enlighten
