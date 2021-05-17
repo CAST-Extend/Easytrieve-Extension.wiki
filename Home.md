@@ -125,11 +125,14 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 
 The following objects will be displayed in CAST Enlighten.
 
-* EASY FILE
-* EASY PROC
-* EASY MACRO
-* EASY REPORT
-* EASY PROGRAM
+|Object ID   |Object Type   | Description |  
+| ----------------|:----------------|:----------------|
+|2015007|Easyfile|EZP File - equivalent to Cobol File Link in the Cobol Program|
+|2015008|Easyproc|EZP Proc|
+|2015010|Easyreport|EZP Report|
+|2015003|Easyproject|EZP Project|
+|2015009|Easymacro|EZP Macro|
+
  
 This translates to the following in CAST Enlighten: 
 
