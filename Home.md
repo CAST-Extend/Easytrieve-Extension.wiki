@@ -136,7 +136,7 @@ This translates to the following in CAST Enlighten: 
 <a name="links"></a>
 
 
-## List of links between custom objects
+# List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
 | callLink        | Program/Proc  | Proc   |  Call to Procedure  |
@@ -146,12 +146,12 @@ This translates to the following in CAST Enlighten: 
 
 
 <a name="graphical"></a>
-## Sample graphical view in Enlighten
+# Sample graphical view in Enlighten
 ![Easytrieve Links](https://github.com/CAST-Extend/Easytrieve-Extension/blob/master/Links.png)
 
 
 <a name="rules"></a>
-## List of quality rules
+# List of quality rules
 none
 
 
