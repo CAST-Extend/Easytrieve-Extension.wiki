@@ -69,6 +69,8 @@ Amend the AdvancedJCL.xml file located in CAST Installation folder with the foll
 
 Once registered, this extension is integrated to the normal process of CAST analysis.
 
+If using Mainframe Analyzer, AdvancedJCL.xml could be present in the extension folder.
+
 <a name="operation"></a>
 # Operation instructions
 
