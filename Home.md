@@ -183,3 +183,5 @@ Replaced Pre processor Batch script with python script to make it compatible wit
 Updated Pre processor script
 ## Version 1.0.5 Release Notes
 Created Match link between Unknown Cobol program and Easytrieve program.
+## Version 1.0.6 Release Notes
+Fixed bug
