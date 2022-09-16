@@ -185,3 +185,5 @@ Updated Pre processor script
 Created Match link between Unknown Cobol program and Easytrieve program.
 ## Version 1.0.6 Release Notes
 Fixed bug
+## Version 1.0.7 Release Notes
+Create link between JCL Step and Easytrieve program
