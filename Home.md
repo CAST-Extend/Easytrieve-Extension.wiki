@@ -187,3 +187,6 @@ Created Match link between Unknown Cobol program and Easytrieve program.
 Fixed bug
 ## Version 1.0.7 Release Notes
 Create link between JCL Step and Easytrieve program
+
+## Version 1.0.8 Release Notes
+replaced .tmp files with .zip file.
