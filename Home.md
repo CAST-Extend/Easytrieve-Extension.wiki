@@ -190,3 +190,6 @@ Create link between JCL Step and Easytrieve program
 
 ## Version 1.0.8 Release Notes
 replaced .tmp files with .zip file.
+
+## Version 1.0.9 Release Notes
+Added dependency of com.castsoftware.labs.cobol.swcopy.update
