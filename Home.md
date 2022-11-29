@@ -200,3 +200,7 @@ Added dependency of com.castsoftware.labs.cobol.swcopy.update
 
 ## Version 1.0.10 Release Notes
 SQL Content in the easytrieve programs is analyzed and appropriate links to DB objects are created. Add dependency from Easytrieve AU to SQL AU.
+
+
+## Version 1.0.11 Release Note
+Fixed issue with easyreport regular expression
