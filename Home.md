@@ -193,3 +193,6 @@ replaced .tmp files with .zip file.
 
 ## Version 1.0.9 Release Notes
 Added dependency of com.castsoftware.labs.cobol.swcopy.update
+
+## Version 1.0.10 Release Notes
+SQL Content in the easytrieve programs is analyzed and appropriate links to DB objects are created. Add dependency from Easytrieve AU to SQL AU.
