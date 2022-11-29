@@ -110,6 +110,10 @@ The source code for Easytrieve  need to be delivered with the following file ex
 | Easytrieve programs  | *.ESY   | Mandatory   | 1 program per file   |
 | Easytrieve macro   | *.MAC   | Mandatory   | 1 macro per file   | 
 
+
+Add dependency between Easytrieve AU and SQL AU.
+![Easytrieve to SQL Links](https://raw.githubusercontent.com/CAST-Extend/Easytrieve-Extension/master/easytrieve_to_sql_dependency.JPG)
+
 <a name="analysis"></a>
 ## Analysis processing
 
@@ -153,7 +157,7 @@ This translates to the following in CAST Enlighten: 
 <a name="graphical"></a>
 # Sample graphical view in Enlighten
 ![Easytrieve Links](https://github.com/CAST-Extend/Easytrieve-Extension/blob/master/Links.png)
-
+![Easytrieve to SQL Links](https://raw.githubusercontent.com/CAST-Extend/Easytrieve-Extension/master/easytrieve_to_sql.JPG)
 
 <a name="rules"></a>
 # List of quality rules
