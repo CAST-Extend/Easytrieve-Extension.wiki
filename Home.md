@@ -204,3 +204,7 @@ SQL Content in the easytrieve programs is analyzed and appropriate links to DB o
 
 ## Version 1.0.11 Release Note
 Fixed issue with easyreport regular expression
+
+
+## Version 1.0.12 Release Note
+Source code will now be auto discovered in the console and AU is created.
