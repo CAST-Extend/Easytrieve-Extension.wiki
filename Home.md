@@ -209,6 +209,8 @@ Fixed issue with easyreport regular expression
 ## Version 1.0.12 Release Note
 Source code will now be auto discovered in the console and AU is created.
 
-
 ## Version 1.0.13 Release Note
 Updated DMT Discoverer.
+
+## Version 1.0.14 Release Note
+Updated discoverer extension version in nuspec.
