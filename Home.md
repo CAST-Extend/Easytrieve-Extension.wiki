@@ -214,3 +214,6 @@ Updated DMT Discoverer.
 
 ## Version 1.0.14 Release Note
 Updated discoverer extension version in nuspec.
+
+## Version 1.0.15 Release Note
+Updated Language name from "Easy" to "Easytrieve"
