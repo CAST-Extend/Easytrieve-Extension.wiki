@@ -220,3 +220,6 @@ Updated Language name from "Easy" to "Easytrieve"
 
 ## Version 1.0.16 Release Note
 Fixed metamodel issue
+
+## Version 1.0.17 Release Note
+Update object type descriptions.
