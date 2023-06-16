@@ -129,29 +129,25 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 <a name="expect"></a>
 # What results can you expect?
 
-The following objects will be displayed in CAST Enlighten.
+## List of custom objects
+The following objects will be displayed in CAST Enlighten and CAST Imaging.
 
-|Object ID   |Object Type   | Description |  
-| ----------------|:----------------|:----------------|
-|2015007|Easyfile|EZP File - equivalent to Cobol File Link in the Cobol Program|
-|2015008|Easyproc|EZP Proc|
-|2015010|Easyreport|EZP Report|
-|2015003|Easyproject|EZP Project|
-|2015009|Easymacro|EZP Macro|
-
- 
-This translates to the following in CAST Enlighten: 
+|Object ID |Object Type   | Description        | Comments                                          |
+| ---------|:-------------|:-------------------|:--------------------------------------------------|
+|2015003   |Eztprogram    |Easytrieve Program  |
+|2015007   |Easyfile      |Easytrieve File     |equivalent to Cobol File Link in the Cobol Program |
+|2015008   |Easyproc      |Easytrieve Procedure|                                                   |
+|2015010   |Easyreport    |Easytrieve Report   |                                                   |
+|2015009   |Easymacro     |Easytrieve Macro    |                                                   |
 
 <a name="links"></a>
-
-
-# List of links between custom objects
-| link type       | Caller type     | Callee type     | Comment                                                         | 
-| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| callLink        | Program/Proc  | Proc   |  Call to Procedure  |
-| accessReadLink        | Program/proc  | Easy File   |  Read Easy File |
-| accessWriteLink        | Program/proc  | Easy File   |  Write Easy File |
-| includeLink        | Program  | Macro   |  Include Macro |
+## List of links between custom objects
+| link type       | Caller type                 | Callee type         | Comment                                                         | 
+| ----------------|:----------------------------|:--------------------|:----------------------------------------------------------------|
+| callLink        | Easytrieve Program/Procedure| Easytrieve Procedure|  Call to Procedure                                              |
+| accessReadLink  | Easytrieve Program/Procedure| Easytrieve File     |  Read Easytrieve File                                           |
+| accessWriteLink | Easytrieve Program/Procedure| Easytrieve File     |  Write Easytrieve File                                          |
+| includeLink     | Easytrieve Program          | Easytrieve Macro    |  Include Macro                                                  |
 
 
 <a name="graphical"></a>
@@ -161,7 +157,8 @@ This translates to the following in CAST Enlighten: 
 
 <a name="rules"></a>
 # List of quality rules
-none
+
+- none
 
 
 <a name="knownIssues"></a>
@@ -179,16 +176,22 @@ none
 
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast User Community.
+
 ## Version 1.0.1 Release Notes
 * Refined many patterns, created new objects and made it working!
+
 ## Version 1.0.3 Release Notes
 Replaced Pre processor Batch script with python script to make it compatible with Console.
+
 ## Version 1.0.4 Release Notes
 Updated Pre processor script
+
 ## Version 1.0.5 Release Notes
 Created Match link between Unknown Cobol program and Easytrieve program.
+
 ## Version 1.0.6 Release Notes
 Fixed bug
+
 ## Version 1.0.7 Release Notes
 Create link between JCL Step and Easytrieve program
 
@@ -199,15 +202,13 @@ replaced .tmp files with .zip file.
 Added dependency of com.castsoftware.labs.cobol.swcopy.update
 
 ## Version 1.0.10 Release Notes
-SQL Content in the easytrieve programs is analyzed and appropriate links to DB objects are created. Add dependency from Easytrieve AU to SQL AU.
-
+SQL Content in the Easytrieve programs is analyzed and appropriate links to DB objects are created. Add dependency from Easytrieve AU to SQL AU.
 
 ## Version 1.0.11 Release Note
-Fixed issue with easyreport regular expression
-
+Fixed issue with Easyreport regular expression
 
 ## Version 1.0.12 Release Note
-Source code will now be auto discovered in the console and AU is created.
+Source code will now be auto discovered in the Console and AU is created.
 
 ## Version 1.0.13 Release Note
 Updated DMT Discoverer.
