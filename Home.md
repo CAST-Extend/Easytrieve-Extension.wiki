@@ -39,7 +39,7 @@ Use Cases of Extension:
 # CAST AIP versions compatibility
 
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
-It relies on UA.    
+It relies on Universal Analyzer and SDK.    
 Furthermore, it has been tested with:    
 - CAST AIP 8.3.16  
 
@@ -55,7 +55,9 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 <a name="configuration"></a>
 # Configuration instructions
 
-Amend the AdvancedJCL.xml file located in CAST Installation folder with the following lines.
+Amend the `AdvancedJCL.xml` file located in CAST Installation folder with the following lines.
+If using Mainframe Analyzer extension, the file `AdvancedJCL.xml` to update would be present in the `Extensions` folder at : 
+C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.mainframe.1.0.24-funcrel
 
     <PROGRAM>
 		<NAME>EZTPA00</NAME>
@@ -69,7 +71,6 @@ Amend the AdvancedJCL.xml file located in CAST Installation folder with the foll
 
 Once registered, this extension is integrated to the normal process of CAST analysis.
 
-If using Mainframe Analyzer, AdvancedJCL.xml could be present in the extension folder.
 
 <a name="operation"></a>
 # Operation instructions
@@ -129,6 +130,7 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 <a name="expect"></a>
 # What results can you expect?
 
+<a name="objects"></a>
 ## List of custom objects
 The following objects will be displayed in CAST Enlighten and CAST Imaging.
 
