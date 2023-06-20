@@ -158,7 +158,7 @@ The following objects will be displayed in CAST Enlighten and CAST Imaging.
 | ----------------|:----------------------------|:--------------------|:----------------------------------------------------------------|
 | matchLink       | COBOL Unknown Program       | Easytrieve Program  | when Unknown Program matches the name of an EasyTrieve program  |
 | callLink        | JCL Step                    | Easytrieve Program  | usage of EZTPA00 to launch Easytrieve Programs (customisation of AdvancedJCL.xml| 
-| useLink         | Easytrieve Program/Procedure| SQL Table, SQL View, SQL Procedure  | UA profile configured with ESQLSearchable category |
+| useLink         | Easytrieve Program/Procedure/Macro| SQL Table, SQL View, SQL Procedure  | UA profile configured with ESQLSearchable category |
 
 <a name="graphical"></a>
 # Sample graphical view in Enlighten
