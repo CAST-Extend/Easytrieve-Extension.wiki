@@ -1,4 +1,4 @@
-Welcome to the EasyTrieve Extension wiki!
+Welcome to the Easytrieve Extension wiki!
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST Labs Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
@@ -18,6 +18,7 @@ The extension is published under GNU LGPL v3 open source license
 - [What results can you expect?](#expect)
    - [List of custom objects](#objects)
    - [List of links between custom objects](#links)
+   - [List of links between Mainframe, SQL object and Easytrieve custom objects](#linksext)
    - [Sample graphical view in Enlighten](#graphical)
    - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
@@ -30,7 +31,7 @@ This is an extenstion for CA Easytrieve Language.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application contains Easytrieve Report generator application source code and you want to view these object types and their links with other objects, then you should install this extension.
+If your Mainframe application contains `Easytrieve Classic` or `Easytrieve Plus` report generator source code and you want to view these object types and their links with other objects, then you should install this extension.
 
 Use Cases of Extension:
 - Function Point Counting
@@ -151,7 +152,8 @@ The following objects will be displayed in CAST Enlighten and CAST Imaging.
 | accessWriteLink | Easytrieve Program/Procedure| Easytrieve File     |  Write Easytrieve File                                          |
 | includeLink     | Easytrieve Program          | Easytrieve Macro    |  Include Macro                                                  |
 
-## List of links between Mainframe and SQL standard objects and Easytrieve custom objects
+<a name="linksext"></a>
+## List of links between Mainframe, SQL standard objects and Easytrieve custom objects
 | link type       | Caller type                 | Callee type         | Comment                                                         | 
 | ----------------|:----------------------------|:--------------------|:----------------------------------------------------------------|
 | matchLink       | COBOL Unknown Program       | Easytrieve Program  | when Unknown Program matches the name of an EasyTrieve program  |
@@ -189,7 +191,7 @@ The following objects will be displayed in CAST Enlighten and CAST Imaging.
 * Refined many patterns, created new objects and made it working!
 
 ## Version 1.0.3 Release Notes
-Replaced Pre processor Batch script with python script to make it compatible with Console.
+Replaced Pre processor Batch script with Python script to make it compatible with `CAST Console`.
 
 ## Version 1.0.4 Release Notes
 Updated Pre processor script
