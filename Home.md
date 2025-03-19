@@ -234,3 +234,6 @@ Fixed metamodel issue
 
 ## Version 1.0.17 Release Note
 Update object type descriptions.
+
+## Version 1.0.18 Release Note
+Added Linux compatibility.
