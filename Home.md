@@ -42,7 +42,9 @@ Use Cases of Extension:
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
 It relies on Universal Analyzer and SDK.    
 Furthermore, it has been tested with:    
-- CAST AIP 8.3.16  
+- CAST AIP 8.3.16
+- CAST AIP 8.4.7
+
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers
@@ -237,3 +239,10 @@ Update object type descriptions.
 
 ## Version 1.0.18 Release Note
 Added Linux compatibility.
+
+## Version 1.1.0-funcrel Release Note
+* Added file extension ezt
+* Rewrite
+* Added Easy SQL Query
+* Added missing database feature
+* Added call to programs
