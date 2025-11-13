@@ -243,6 +243,6 @@ Added Linux compatibility.
 ## Version 1.1.0-funcrel Release Note
 * Added file extension ezt
 * Rewrite
-* Added Easy SQL Query
+* Added Easytrieve SQL Query
 * Added missing database feature
 * Added call to programs
