@@ -235,6 +235,6 @@ Added Linux compatibility.
 ## Version 1.1.0-funcrel Release Note
 * Added file extension *.ezt
 * Rewrite
-* Added Easytrieve SQL Query, this enable the 25 quality rules computed by SQL Analyzer on `Easytrieve SQL Query` objects (on their SqlQuery property)  
+* Added Easytrieve SQL Query, this enable the 25 quality rules computed by SQL Analyzer on `Easytrieve SQL Query` objects (on their `CAST_SQL_MetricableQuery.sqlQuery` property)  
 * Added missing database feature, embedded inside the extension  
 * Added call to programs feature, for program linking protocol by Universal Linker    
