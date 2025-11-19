@@ -27,14 +27,15 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This is an extenstion for CA Easytrieve Language.
+This is an extension for `CA Easytrieve` Language.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
 If your Mainframe application contains `Easytrieve Classic` or `Easytrieve Plus` report generator source code and you want to view these object types and their links with other objects, then you should install this extension.
 
 Use Cases of Extension:
-- Function Point Counting
+- Function Point Counting  
+- Knowledge descovery  
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
@@ -42,8 +43,8 @@ Use Cases of Extension:
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
 It relies on Universal Analyzer and SDK.    
 Furthermore, it has been tested with:    
-- CAST AIP 8.3.16
-- CAST AIP 8.4.7
+- CAST AIP 8.3.16, 8.3.60  
+- CAST AIP 8.4.7  
 
 
 <a name="supporteddbms"></a>
@@ -77,31 +78,7 @@ Once registered, this extension is integrated to the normal process of CAST anal
 
 <a name="operation"></a>
 # Operation instructions
-
-* Download the extension from CAST Extension Downloader
-  * The CAST Extension Downloader is provided along with the CAST Installation
-* Install with CAST Server Manager
-  * Installing an extension with new CAST Schemas
-    * Launch CAST Server Manager from windows start menu and connect to the CAST Storage Service or commercial RDBMS that   is hosting your existing CAST schemas.
-    * Click Schema Installation or Database Installation on the toolbar
-    * Select either Application Analytics platform installation or Additional Analysis platform as per your requirements, then click Next.
-    * If you have downloaded any extensions with the CAST Extension Downloader (i.e. you have extensions located in %PROGRAMDATA%\CAST\CAST\Extensions), you will see Select Extension to Install view
-    * You now need to choose the Version you would like to install with CAST Server Manager. To do so use the drop down list in the Version column
-    * Once extension is selected for installation, click the Next button to continue.
-    * The CAST schema installation options will now be displayed.
-    * Click to Proceed to start the installation.
-    * On completion of the CAST schema installation process, your chosen extensions will also have been installed
-* Installing an extension with existing CAST schemas
-  * Launch CAST Server Manager from the Windows Start menu and connect to the CAST Storage Service or commercial RDBMS that is hosting your existing CAST schemas.
-  * Existing CAST schemas are listed in the CAST Server Manager window - if they have been installed as a "combined" installation (i.e. all at the same time) then they will be grouped together. Schemas that have been installed separately, will be listed separately.
-  * You must install the extensions to all the schemas used by your target Application
-Simply right click the "combined group" schema and then select Manage Extensions, you will see Select Extension to Install view
-  * You now need to choose the Version you would like to install with CAST Server Manager. To do so use the drop down list in the Version column
-  * Once extension is selected for installation, click the Next button to continue
-  * The CAST schema installation options will now be displayed
-  * Click to Proceed to start the installation
-  * On completion of the CAST schema installation process, your chosen extensions will also have been installed
-
+Extension will be automatically installed when `Fast Scan` detects the presence of .ESY or .EST source files in the source code delivery.  
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
@@ -109,25 +86,27 @@ Simply right click the "combined group" schema and then select Manage Extensions
 The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories:
 The source code for Easytrieve  need to be delivered with the following file extensions:
 
-|Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| Easytrieve programs  | *.ESY   | Mandatory   | 1 program per file   |
-| Easytrieve macro   | *.MAC   | Mandatory   | 1 macro per file   | 
+|Source Code Type   | Required Extension |  Mandatory/Optional | Comments                                        |
+| ----------------- | ------------------ |  ------------------ | -------------------------------------------     |
+| Easytrieve programs  | *.ESY           | Mandatory           | 1 program per file                              |
+| Easytrieve programs  | *.EZT           | Optional            | 1 program per file. Easytrieve Plus source code |
+| Easytrieve macro     | *.MAC           | Optional            | 1 macro per file                                | 
 
 
-Add dependency between Easytrieve AU and SQL AU.
-![Easytrieve to SQL Links](https://raw.githubusercontent.com/CAST-Extend/Easytrieve-Extension/master/easytrieve_to_sql_dependency.JPG)
+Add dependency between Easytrieve AU and SQL AU.  No more required since 1.1.0-funcrel 
 
 <a name="analysis"></a>
 ## Analysis processing
 
-Analyze your delivered application source code in the CAST Management Studio using a User Defined UA Job by Selecting Easytrieve from the technology list.
+Deliver source code in Console with the file extensions described above.  
+A discoverer will create an Analysis Unit automatically.   
+If this is not the case, create a User Defined UA Job by Selecting `Easytrieve` from the technology list.  
 
 <a name="checks"></a>
 
 ## Checks to be performed upon analysis
 
-Once the Extension has been used in the CAST AIP analysis/snapshot process, this sections describes the typical outputs, results that can be expected, depending on the extension type. It present, the typical outputs, objects and links in case of extension of technology coverage that can be displayed in CAST Enlighten
+Once the Extension has been used in the CAST Imaging analysis/snapshot process, this sections describes the typical outputs, results that can be expected, depending on the extension type. It present, the typical outputs, objects and links in case of extension of technology coverage that can be displayed in CAST Enlighten / CAST Imaging.   
 
 
 <a name="expect"></a>
@@ -142,8 +121,14 @@ The following objects will be displayed in CAST Enlighten and CAST Imaging.
 |2015003   |Eztprogram    |Easytrieve Program  |
 |2015007   |Easyfile      |Easytrieve File     |equivalent to Cobol File Link in the Cobol Program |
 |2015008   |Easyproc      |Easytrieve Procedure|                                                   |
-|2015010   |Easyreport    |Easytrieve Report   |                                                   |
 |2015009   |Easymacro     |Easytrieve Macro    |                                                   |
+|2015010   |Easyreport    |Easytrieve Report   |                                                   |
+|2015011   |EasyCalltoProgram             |Easytrieve Call to Program |                            |
+|2015012   |EasySQLQuery                  |Easytrieve SQL Query       |                            |
+|2015014   |Easy_MissingTable_Schema      |Missing Schema             |                            |
+|2015015   |Easy_MissingTable_Table       |Missing Table              |                            |
+|2015016   |Easy_MissingTable_TableColumn |Missing Table Column       |                            |
+|2015017   |Easy_MissingTable_Procedure   |Missing Procedure          |                            |
 
 <a name="links"></a>
 ## List of links between custom objects
@@ -153,6 +138,9 @@ The following objects will be displayed in CAST Enlighten and CAST Imaging.
 | accessReadLink  | Easytrieve Program/Procedure| Easytrieve File     |  Read Easytrieve File                                           |
 | accessWriteLink | Easytrieve Program/Procedure| Easytrieve File     |  Write Easytrieve File                                          |
 | includeLink     | Easytrieve Program          | Easytrieve Macro    |  Include Macro                                                  |
+| callLink        | Easytrieve Program/Procedure| Easytrieve Call to Program |                                                          |
+
+
 
 <a name="linksext"></a>
 ## List of links between Mainframe, SQL standard objects and Easytrieve custom objects
@@ -161,6 +149,8 @@ The following objects will be displayed in CAST Enlighten and CAST Imaging.
 | matchLink       | COBOL Unknown Program       | Easytrieve Program  | when Unknown Program matches the name of an EasyTrieve program  |
 | callLink        | JCL Step                    | Easytrieve Program  | usage of EZTPA00 to launch Easytrieve Programs (customisation of AdvancedJCL.xml| 
 | useLink         | Easytrieve Program/Procedure/Macro| SQL Table, SQL View, SQL Procedure  | UA profile configured with ESQLSearchable category |
+| useLink         | Easytrieve Program/Procedure/Macro| SQL Table, SQL View, SQL Procedure  | UA profile configured with ESQLSearchable category |
+| callLink        | Easytrieve Call to Program  | any matching program (COBOL, Assembler, Rexx,...) | Program linking protocol by Universal Linker |
 
 <a name="graphical"></a>
 # Sample graphical view in Enlighten
@@ -170,7 +160,9 @@ The following objects will be displayed in CAST Enlighten and CAST Imaging.
 <a name="rules"></a>
 # List of quality rules
 
-- none
+- none on Easytrieve language
+- Since 1.1.0-funcrel, the **25 quality rules** computed by **SQL Analyzer** on `Easytrieve SQL Query` objects.
+  See [Client side support](https://doc.castsoftware.com/technologies/sql/extensions/com.castsoftware.sqlanalyzer/3.7/#client-side-support)
 
 
 <a name="knownIssues"></a>
@@ -241,8 +233,8 @@ Update object type descriptions.
 Added Linux compatibility.
 
 ## Version 1.1.0-funcrel Release Note
-* Added file extension ezt
+* Added file extension *.ezt
 * Rewrite
-* Added Easytrieve SQL Query
-* Added missing database feature
-* Added call to programs
+* Added Easytrieve SQL Query, this enable the 25 quality rules computed by SQL Analyzer on `Easytrieve SQL Query` objects (on their SqlQuery property)  
+* Added missing database feature, embedded inside the extension  
+* Added call to programs feature, for program linking protocol by Universal Linker    
