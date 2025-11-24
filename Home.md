@@ -8,6 +8,7 @@ The extension is published under GNU LGPL v3 open source license
 # Table of content
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
+- [Use cases](#usecases)
 - [CAST AIP versions compatibility](#aipcompatibility)
 - [Supported DBMS servers](#supporteddbms)
 - [Configuration instructions](#configuration)
@@ -33,19 +34,30 @@ This is an extension for `CA Easytrieve` Language.
 # In what situation should you install this extension?
 If your Mainframe application contains `Easytrieve Classic` or `Easytrieve Plus` report generator source code and you want to view these object types and their links with other objects, then you should install this extension.
 
-Use Cases of Extension:
-- Function Point Counting  
-- Knowledge descovery  
+<a name="usecases"></a>
+# Use cases
+
+This extension provides the following support:
+* **Knowledge Discovery** : a green tick indicates that Impact Analysis within Enlighten is supported, as far as links accuracy permits
+* **Function Points (transactions)**: a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
+* **Sizing**: a green tick indicates that the quality model can measure technical sizes
+* **Quality**: a green tick indicates that a minimum set of Quality Rules exists
+
+| Knowledge Discovery | FP count  | Sizing | Quality |
+|:-------------------:|:---------:|:------:|:-------:|
+| ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)| 
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
-It relies on Universal Analyzer and SDK.    
-Furthermore, it has been tested with:    
-- CAST AIP 8.3.16, 8.3.60  
-- CAST AIP 8.4.7  
+This extension is compatible with **all AIP versions from 8.3.3 to 8.3.60**, and will be also in future versions.
+It relies on Universal Analyzer and Extension SDK.
 
+| CAST AIP Core Release | has previously worked                                 | in version of extension                   |
+|:---------------------:|:-----------------------------------------------------:|:-----------------------------------------:|
+| 8.4.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 1.1.0-funcrel tested with 8.4.7           | 
+| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 8.3.16, 1.1.0-funcrel tested with 8.3.60  | 
+ 
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers
