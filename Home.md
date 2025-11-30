@@ -90,7 +90,7 @@ Once registered, this extension is integrated to the normal process of CAST anal
 
 <a name="operation"></a>
 # Operation instructions
-Extension will be automatically installed when `Fast Scan` detects the presence of .ESY or .EST source files in the source code delivery.  
+Extension will be automatically installed when `Fast Scan` detects the presence of .ESY or .EZT source files in the source code delivery.  
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
@@ -98,11 +98,11 @@ Extension will be automatically installed when `Fast Scan` detects the presence 
 The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories:
 The source code for Easytrieve  need to be delivered with the following file extensions:
 
-|Source Code Type   | Required Extension |  Mandatory/Optional | Comments                                        |
-| ----------------- | ------------------ |  ------------------ | -------------------------------------------     |
-| Easytrieve programs  | *.ESY           | Mandatory           | 1 program per file                              |
-| Easytrieve programs  | *.EZT           | Optional            | 1 program per file. Easytrieve Plus source code |
-| Easytrieve macro     | *.MAC           | Optional            | 1 macro per file                                | 
+|Source Code Type   | Required Extension |  Mandatory/Optional | Comments                                                                     |
+| ----------------- | ------------------ |  ------------------ | ------------------------------------------------------------------------     |
+| Easytrieve programs  | *.ESY           | Mandatory           | 1 program per file                                                           |
+| Easytrieve programs  | *.EZT           | Optional            | 1 program per file. Alternate file extension for Easytrieve Plus source code |
+| Easytrieve macro     | *.MAC           | Optional            | 1 macro per file                                                             | 
 
 
 Add dependency between Easytrieve AU and SQL AU.  No more required since 1.1.0-funcrel 
